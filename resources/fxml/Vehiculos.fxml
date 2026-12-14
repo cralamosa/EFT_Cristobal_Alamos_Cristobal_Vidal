@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.motorsur.ui.VehiculosController">
+    <top>
+        <HBox spacing="8" alignment="CENTER_LEFT">
+            <padding><Insets top="8" right="8" bottom="8" left="8"/></padding>
+            <Label text="Buscar (patente, RUT o nombre):"/>
+            <TextField fx:id="buscar" HBox.hgrow="ALWAYS"/>
+            <Label text="Tipo:"/>
+            <ComboBox fx:id="filtroTipo"/>
+            <Button text="Ver detalle" onAction="#verDetalle"/>
+            <Button text="Propietarios" onAction="#verPropietarios"/>
+        </HBox>
+    </top>
+    <left>
+        <VBox spacing="8">
+            <padding><Insets top="0" right="8" bottom="8" left="8"/></padding>
+            <GridPane hgap="6" vgap="4">
+                <columnConstraints>
+                    <ColumnConstraints minWidth="150"/>
+                    <ColumnConstraints minWidth="170" hgrow="ALWAYS"/>
+                </columnConstraints>
+                <Label text="Tipo" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="tipo" maxWidth="Infinity" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                <Label text="Patente" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="patente" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                <Label text="Marca" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="marca" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                <Label text="Modelo" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="modelo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+                <Label text="Año" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                <TextField fx:id="anio" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+                <Label text="Kilometraje" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                <TextField fx:id="km" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+                <Label text="Estado" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="estado" maxWidth="Infinity" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+                <Label text="RUT (12.345.678-9)" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+                <TextField fx:id="rut" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+                <Label text="Nombre propietario" GridPane.rowIndex="8" GridPane.columnIndex="0"/>
+                <TextField fx:id="nombre" GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+                <Label text="Teléfono (9 dígitos)" GridPane.rowIndex="9" GridPane.columnIndex="0"/>
+                <TextField fx:id="telefono" GridPane.rowIndex="9" GridPane.columnIndex="1"/>
+                <Label fx:id="etiqueta1" GridPane.rowIndex="10" GridPane.columnIndex="0"/>
+                <TextField fx:id="dato1" GridPane.rowIndex="10" GridPane.columnIndex="1"/>
+                <Label fx:id="etiqueta2" GridPane.rowIndex="11" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="dato2" maxWidth="Infinity" GridPane.rowIndex="11" GridPane.columnIndex="1"/>
+            </GridPane>
+            <HBox spacing="6" alignment="CENTER">
+                <Button text="Agregar" onAction="#agregar"/>
+                <Button text="Actualizar" onAction="#actualizar"/>
+                <Button text="Eliminar" onAction="#eliminar"/>
+                <Button text="Limpiar" onAction="#limpiarFormulario"/>
+            </HBox>
+        </VBox>
+    </left>
+    <center>
+        <TableView fx:id="tabla" onMouseClicked="#dobleClic">
+            <columns>
+                <TableColumn fx:id="colPatente" text="Patente" prefWidth="80"/>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="100"/>
+                <TableColumn fx:id="colMarca" text="Marca" prefWidth="90"/>
+                <TableColumn fx:id="colModelo" text="Modelo" prefWidth="90"/>
+                <TableColumn fx:id="colPropietario" text="Propietario" prefWidth="160"/>
+                <TableColumn fx:id="colEstado" text="Estado" prefWidth="100"/>
+                <TableColumn fx:id="colCosto" text="Costo" prefWidth="80"/>
+            </columns>
+        </TableView>
+    </center>
+    <padding><Insets bottom="0"/></padding>
+</BorderPane>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" spacing="8"
+      fx:controller="cl.motorsur.ui.PropietariosController">
+    <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+    <Label text="Propietarios registrados y vehículos en el taller" style="-fx-font-weight: bold;"/>
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS" prefWidth="560" prefHeight="320">
+        <columns>
+            <TableColumn fx:id="colRut" text="RUT" prefWidth="110"/>
+            <TableColumn fx:id="colNombre" text="Nombre" prefWidth="250"/>
+            <TableColumn fx:id="colTelefono" text="Teléfono" prefWidth="100"/>
+            <TableColumn fx:id="colVehiculos" text="Vehículos" prefWidth="80"/>
+        </columns>
+    </TableView>
+    <HBox alignment="CENTER_RIGHT">
+        <Button text="Cerrar" onAction="#cerrar" defaultButton="true"/>
+    </HBox>
+</VBox>

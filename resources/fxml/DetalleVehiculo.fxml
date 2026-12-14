@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" spacing="12"
+      fx:controller="cl.motorsur.ui.DetalleController">
+    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+    <Label fx:id="titulo" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    <GridPane hgap="12" vgap="6">
+        <columnConstraints>
+            <ColumnConstraints minWidth="140"/>
+            <ColumnConstraints minWidth="200" hgrow="ALWAYS"/>
+        </columnConstraints>
+        <Label text="Tipo" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <Label fx:id="lblTipo" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Año / Kilometraje" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Label fx:id="lblAnioKm" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <Label text="Estado" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Label fx:id="lblEstado" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <Label text="Propietario" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <Label fx:id="lblPropietario" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+        <Label text="RUT / Teléfono" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <Label fx:id="lblContacto" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+        <Label fx:id="nomEsp1" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <Label fx:id="lblEsp1" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+        <Label fx:id="nomEsp2" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+        <Label fx:id="lblEsp2" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+        <Label text="Costo estimado" style="-fx-font-weight: bold;" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+        <Label fx:id="lblCosto" style="-fx-font-weight: bold;" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+    </GridPane>
+    <HBox alignment="CENTER_RIGHT">
+        <Button text="Cerrar" onAction="#cerrar" defaultButton="true"/>
+    </HBox>
+</VBox>
