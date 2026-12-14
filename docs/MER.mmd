@@ -1,0 +1,44 @@
+erDiagram
+    PROPIETARIO ||--o{ VEHICULO : "posee (max. 3)"
+    ESTADO_SERVICIO ||--o{ VEHICULO : "clasifica"
+    VEHICULO ||--o| AUTO : "es un"
+    VEHICULO ||--o| MOTOCICLETA : "es una"
+    VEHICULO ||--o| CAMION : "es un"
+
+    PROPIETARIO {
+        int id_propietario PK
+        varchar rut UK
+        varchar nombre_completo
+        char telefono
+    }
+    ESTADO_SERVICIO {
+        tinyint id_estado PK
+        varchar nombre_estado UK
+        tinyint orden_flujo UK
+    }
+    VEHICULO {
+        varchar patente PK
+        int id_propietario FK
+        tinyint id_estado FK
+        varchar tipo_vehiculo
+        varchar marca
+        varchar modelo
+        smallint anio_fabricacion
+        int kilometraje
+        datetime fecha_ingreso
+    }
+    AUTO {
+        varchar patente PK,FK
+        tinyint cantidad_puertas
+        varchar combustible
+    }
+    MOTOCICLETA {
+        varchar patente PK,FK
+        smallint cilindrada
+        varchar tipo_uso
+    }
+    CAMION {
+        varchar patente PK,FK
+        decimal capacidad_carga_ton
+        tinyint cantidad_ejes
+    }
