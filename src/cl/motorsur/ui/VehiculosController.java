@@ -101,7 +101,7 @@ public class VehiculosController {
         intentar(() -> {
             Vehiculo v = tabla.getSelectionModel().getSelectedItem();
             if (v == null) throw new IllegalArgumentException("Selecciona un vehículo de la tabla.");
-            DetalleController c = Navegador.abrir("/fxml/DetalleVehiculo.fxml", "Detalle del vehículo", tabla.getScene().getWindow());
+            DetalleController c = Navegador.abrir("/cl/motorsur/ui/DetalleVehiculo.fxml", "Detalle del vehículo", tabla.getScene().getWindow());
             c.mostrar(v);
         });
     }
@@ -113,7 +113,7 @@ public class VehiculosController {
 
     @FXML
     private void verPropietarios() {
-        intentar(() -> Navegador.<PropietariosController>abrir("/fxml/Propietarios.fxml", "Propietarios", tabla.getScene().getWindow()));
+        intentar(() -> Navegador.<PropietariosController>abrir("/cl/motorsur/ui/Propietarios.fxml", "Propietarios", tabla.getScene().getWindow()));
     }
 
     // ---- lógica interna ----------------------------------------------------------------------

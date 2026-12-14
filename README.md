@@ -1,12 +1,12 @@
 # Taller MotorSur (EFT DSY1102)
 
-Aplicación JavaFX (FXML) + JDBC/MySQL para gestionar vehículos de un taller.
+Ejecutar la clase `cl.motorsur.Launcher` (o `mvn javafx:run`). Aplicación JavaFX (FXML) + JDBC/MySQL para gestionar vehículos de un taller.
 
 ## Arquitectura
 
 | Capa | Paquete / carpeta | Contenido |
 |------|-------------------|-----------|
-| Vista | `resources/fxml`, `cl.motorsur.ui` | `Vehiculos.fxml`, `DetalleVehiculo.fxml`, `Propietarios.fxml` y sus controladores |
+| Vista | `src/cl/motorsur/ui` (*.fxml), `cl.motorsur.ui` | `Vehiculos.fxml`, `DetalleVehiculo.fxml`, `Propietarios.fxml` y sus controladores |
 | Servicio | `cl.motorsur.service` | `Validador` |
 | Acceso a datos (DAO) | `cl.motorsur.dao` | `GenericDAO<T,ID>` → `VehiculoDAO`, `PropietarioDAO` (interfaces) → `VehiculoDAOImpl`, `PropietarioDAOImpl` (JDBC) |
 | Modelo | `cl.motorsur.model` | `Vehiculo` (abstracta) → `Auto`, `Motocicleta`, `Camion`; `Propietario`, `ResumenPropietario` |
