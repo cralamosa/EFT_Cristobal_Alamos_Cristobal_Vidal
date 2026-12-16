@@ -17,7 +17,7 @@ public class PropietariosController {
     @FXML private TableColumn<ResumenPropietario, String> colRut, colNombre, colTelefono, colVehiculos;
 
     private final PropietarioDAO dao = new PropietarioDAOImpl();
-,
+
     @FXML
     private void initialize() {
         colRut.setCellValueFactory(c -> new SimpleStringProperty(c.getValue().propietario().rut()));

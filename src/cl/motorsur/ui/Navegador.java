@@ -11,7 +11,7 @@ import javafx.stage.Window;
 /** Abre las vistas secundarias (ventanas modales) y entrega su controlador. */
 final class Navegador {
     private Navegador() { }
-,
+
     static <C> C abrir(String fxml, String titulo, Window dueno) throws IOException {
         FXMLLoader cargador = new FXMLLoader(Navegador.class.getResource(fxml));
         Parent raiz = cargador.load();

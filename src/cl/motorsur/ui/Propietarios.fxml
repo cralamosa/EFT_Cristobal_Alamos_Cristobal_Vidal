@@ -20,4 +20,3 @@
         <Button text="Cerrar" onAction="#cerrar" defaultButton="true"/>
     </HBox>
 </VBox>
-,
