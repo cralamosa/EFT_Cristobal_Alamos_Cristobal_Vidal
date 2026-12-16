@@ -8,7 +8,7 @@ import javafx.scene.control.Label;
 public class DetalleController {
     @FXML private Label titulo, lblTipo, lblAnioKm, lblEstado, lblPropietario, lblContacto,
             nomEsp1, lblEsp1, nomEsp2, lblEsp2, lblCosto;
-
+    .
     public void mostrar(Vehiculo v) {
         Propietario p = v.getPropietario();
         titulo.setText(v.getPatente() + " — " + v.getMarca() + " " + v.getModelo());
