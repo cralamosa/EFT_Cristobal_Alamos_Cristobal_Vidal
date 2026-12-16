@@ -236,5 +236,5 @@ public class VehiculosController {
         tipo.setDisable(false);
         patente.setEditable(true);
         estado.getSelectionModel().selectFirst();
-    }
+    },
 }
