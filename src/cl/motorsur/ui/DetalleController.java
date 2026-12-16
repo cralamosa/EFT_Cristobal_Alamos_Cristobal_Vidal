@@ -29,7 +29,7 @@ public class DetalleController {
         lblEsp2.setText(String.valueOf(datos[1]));
         lblCosto.setText(String.format("$%,d", v.calcularCosto()));
     }
-    .
+
     @FXML
     private void cerrar() {
         Navegador.cerrar(titulo);
